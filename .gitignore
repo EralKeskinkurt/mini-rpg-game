@@ -1,0 +1,10 @@
+# Visual Studio
+*.sln
+*.vcxproj*
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.user
+*.ipch
